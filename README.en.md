@@ -1,6 +1,6 @@
 # WeChat Official Account RSS snapshots · OneFeedAPI
 
-[中文](README.md) · [API](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader)
+[中文](README.md) · [API](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader&capability=wechat_mp.accounts.articles.list)
 
 Merge by article URL so two stories with the same headline survive. Open feed.xml locally. For a subscription, publish only reviewed XML to a stable address, keeping checkpoints private.
 

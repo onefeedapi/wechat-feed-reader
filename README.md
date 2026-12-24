@@ -4,7 +4,7 @@
 
 Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
 
-[English](README.en.md) · [API](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader)
+[English](README.en.md) · [API](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader&capability=wechat_mp.accounts.articles.list)
 
 按原文 URL 合并多次快照。两篇同名文章仍是两个条目。用本地阅读器打开 feed.xml。订阅器需要稳定地址时，仅把审核后的 XML 放到你控制的静态地址，切勿上传整个运行目录。
 
