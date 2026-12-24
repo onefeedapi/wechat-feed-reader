@@ -4,6 +4,33 @@
 
 Merge by article URL so two stories with the same headline survive. Open feed.xml locally. For a subscription, publish only reviewed XML to a stable address, keeping checkpoints private.
 
+<!-- task-install -->
+
+## Count distinct coverage in a feed
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-coverage-ledger)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-coverage-ledger
+```
+
+Two feed entries share a URL and a third uses the same title at a different URL. Keep two links and flag the original publisher for review.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[wechat-trending-brief](https://github.com/onefeedapi/skills/tree/main/wechat-trending-brief)
+
+`npx skills add onefeedapi/skills --skill wechat-trending-brief`
+
+[wechat-index-spikes](https://github.com/onefeedapi/skills/tree/main/wechat-index-spikes)
+
+`npx skills add onefeedapi/skills --skill wechat-index-spikes`
+
+</details>
+
+<!-- /task-install -->
+
 ## Offline trial
 
 Use Python 3.9 or later. The default run uses bundled fixtures. Merging identical snapshots leaves only the header in new.csv.

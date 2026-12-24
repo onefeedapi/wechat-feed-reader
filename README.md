@@ -8,6 +8,35 @@ Failed requests are free. Previously successful pages are billed individually, i
 
 按原文 URL 合并多次快照。两篇同名文章仍是两个条目。用本地阅读器打开 feed.xml。订阅器需要稳定地址时，仅把审核后的 XML 放到你控制的静态地址，切勿上传整个运行目录。
 
+<!-- task-install -->
+
+## 区分转载和新增报道 · Count distinct coverage in a feed
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/wechat-coverage-ledger)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-coverage-ledger
+```
+
+只看订阅快照。同一链接两次出现，另有同标题不同链接一条。输出两个链接，把首发关系标为待核查。
+
+Two feed entries share a URL and a third uses the same title at a different URL. Keep two links and flag the original publisher for review.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[公众号近三日热门文章选题 · wechat-trending-brief](https://github.com/onefeedapi/skills/tree/main/wechat-trending-brief)
+
+`npx skills add onefeedapi/skills --skill wechat-trending-brief`
+
+[微信指数热点异常日分析 · wechat-index-spikes](https://github.com/onefeedapi/skills/tree/main/wechat-index-spikes)
+
+`npx skills add onefeedapi/skills --skill wechat-index-spikes`
+
+</details>
+
+<!-- /task-install -->
+
 ## 离线演示
 
 需要 Python 3.9 或更高版本。安装后默认读取本地模拟数据。把同一份结果合并两次，new.csv 应只有表头。
