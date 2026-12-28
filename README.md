@@ -58,3 +58,15 @@ wechat-feed-reader --live --input source.json --steps 1 --budget 0.02 --run snap
 ```
 
 预算以美元计，涵盖同一运行累计预留。继续翻页时沿用原运行名并按需提高总预算。游标过期或费用不明时先检查账单。同一来源的新快照用新运行名，合并时先旧后新，输出到不存在的目录。缺失条目不会被推断为删除。只处理有权访问的公开数据。
+
+## [公众号文章表现 · Review engagement](skills/wechat-article-engagement/SKILL.md)
+
+分开记录订阅快照时间和阅读量采样时间，未返回的分享量留空。 实时查询需另行配置 OneFeedAPI MCP 并确认费用。
+
+Keep the feed snapshot time separate from the metric observation time. A missing share count stays unknown. Live lookups require the OneFeedAPI MCP service and cost approval.
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-engagement
+```
+
+[OneFeedAPI Skills](https://github.com/onefeedapi/skills/tree/main/wechat-article-engagement) · [MIT (wechat-article-engagement)](skills/wechat-article-engagement/LICENSE)

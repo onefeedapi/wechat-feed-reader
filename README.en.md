@@ -52,3 +52,13 @@ wechat-feed-reader --live --input source.json --steps 1 --budget 0.02 --run snap
 ```
 
 The USD budget covers the entire run. Resume with the same name and a higher total ceiling if needed. Check billing before retrying expired or uncertain requests. Use a new name for a fresh snapshot. Merge older then newer into a fresh folder. Missing rows are retained. Use authorized public data only.
+
+## [Review engagement](skills/wechat-article-engagement/SKILL.md)
+
+Keep the feed snapshot time separate from the metric observation time. A missing share count stays unknown. Live lookups require the OneFeedAPI MCP service and cost approval.
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-engagement
+```
+
+[OneFeedAPI Skills](https://github.com/onefeedapi/skills/tree/main/wechat-article-engagement) · [MIT (wechat-article-engagement)](skills/wechat-article-engagement/LICENSE)
