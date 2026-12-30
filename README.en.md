@@ -1,5 +1,15 @@
 # WeChat Official Account RSS snapshots · OneFeedAPI
 
+## Moving several publishers into one feed reader
+
+Run this offline in the repository root. Substitute a space-separated list of results.csv snapshots in chronological order. Each publisher gets a stable feed URL. A repeated link updates its title within that account, while two different links with the same headline remain separate.
+
+```sh
+python3 -m wechat_feed_reader.library wechat_feed_reader/expected.csv --base https://example.org/feeds/ --out public-feed
+```
+
+Replace the example base with a directory you control. Review IDs and links before hosting the XML files there, then import subscriptions.opml into your reader. For the next refresh, combine old and new snapshots in a fresh output directory and replace the hosted XML. No automatic fetching, upload or scheduling occurs.
+
 [中文](README.md) · [API](https://onefeedapi.com/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader&capability=wechat_mp.accounts.articles.list)
 
 Merge by article URL so two stories with the same headline survive. Open feed.xml locally. For a subscription, publish only reviewed XML to a stable address, keeping checkpoints private.

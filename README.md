@@ -1,8 +1,18 @@
 # 微信公众号 RSS 订阅快照 · OneFeedAPI
 
-公众号文章同步按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+## 多个公众号怎么一次导入 RSS 阅读器？
 
-Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
+在仓库根目录运行下面的离线示例。实际使用时把示例 CSV 替换成多个账号的 results.csv，文件名之间留空格。按账号分组，同一个账号内按文章链接去重，重复链接用最后读入的标题。不同账号即使发了相同标题也会保留。
+
+```sh
+python3 -m wechat_feed_reader.library wechat_feed_reader/expected.csv --base https://example.org/feeds/ --out public-feed
+```
+
+将示例域名换成你控制的 HTTPS 目录。检查文章链接和账号 ID 后，只上传输出目录中的 XML，再把 subscriptions.opml 导入阅读器。账号对应的文件名固定，后续用新旧快照一起生成到新目录并替换托管文件。此命令不会自动采集、托管或定时刷新。
+
+公众号文章同步按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-feed-reader)。
+
+Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=wechat-feed-reader) before retrying.
 
 [English](README.en.md) · [API](https://onefeedapi.com/zh/apis/wechat_mp/accounts/articles/list/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=wechat-feed-reader&capability=wechat_mp.accounts.articles.list)
 
